@@ -1,0 +1,28 @@
+# Compiled output
+*.class
+bin/
+out/
+target/
+build/
+
+# Packaging
+*.jar
+*.war
+*.ear
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+hs_err_pid*
