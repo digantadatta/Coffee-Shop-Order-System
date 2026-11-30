@@ -67,8 +67,13 @@ You can also open the folder in VS Code or any Java IDE with `src` as the source
 │   ├── Tea.java        # tea, optional sugar
 │   ├── Water.java      # water, optional ice
 │   └── Juice.java      # juice, fruit selection
-└── docs/screenshots/   # images used in this README
+├── docs/screenshots/   # images used in this README
+└── .github/workflows/ci.yml   # compiles all sources on every push and pull request
 ```
+
+## Continuous integration
+
+A GitHub Actions workflow (`.github/workflows/ci.yml`) compiles every source file with `javac` on JDK 17 for each push to `main` and each pull request.
 
 ## License
 
